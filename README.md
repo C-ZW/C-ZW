@@ -1,6 +1,6 @@
 ### Hi, I'm C-ZW 👋
 
-Backend engineer moving into AI infra. These days I build developer tools around coding agents (Claude Code, Codex), plus Rust tooling for embedded Linux.
+Backend engineer. These days I build developer tools around coding agents (Claude Code, Codex).
 
 #### 🔧 Featured projects
 
@@ -19,6 +19,6 @@ Backend engineer moving into AI infra. These days I build developer tools around
 
 #### 🧰 Tools I use
 
-Rust · TypeScript · Python · Dart/Flutter · Go · Claude Code · Codex · MCP
+TypeScript · Python · Dart/Flutter · Go · Claude Code · Codex · MCP
 
 <sub>Older practice and interview repos are archived.</sub>
